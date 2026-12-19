@@ -40,11 +40,11 @@ export const armory = {
 export const myBlaster = {
   name: "Patriot",
   base: "smg",
-  damage: ,
-  rpm: ,
-  magSize: ,
+  damage: 20,
+  rpm: 1000,
+  magSize: 50,
   glow: "#ffffff",
-  reason: "",
+  reason: "Pretty good for a smg",
 };
 
 // EXTRA (only if you finish early) · a twin on key 3: same DPS,
