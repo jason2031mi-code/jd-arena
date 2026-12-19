@@ -18,7 +18,7 @@
 export const game = {
   // The name of your game. It shows on screen and in your
   // GAME: proof line. 2 to 24 letters.
-  name: "jd2-Laser Arena",
+  name: "jd3-Laser Arena",
 
   // The first message players read when the game starts.
   // Up to 80 letters.
