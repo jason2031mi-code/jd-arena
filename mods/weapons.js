@@ -29,8 +29,8 @@ export const armory = {
   name: "Laser Rifle",
   damage: 25,
   rpm: 900,
-  magSize: 045,
-  reason: "",
+  magSize: 45,
+  reason: "Reasonable rpm, damage, and mag size.",
 };
 
 // STEP 2 · Your own blaster, on key 4.
