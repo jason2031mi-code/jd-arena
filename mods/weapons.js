@@ -40,9 +40,9 @@ export const armory = {
 export const myBlaster = {
   name: "Patriot",
   base: "smg",
-  damage: 25,
-  rpm: 850,
-  magSize: 45,
+  damage: ,
+  rpm: ,
+  magSize: ,
   glow: "#ffffff",
   reason: "",
 };
