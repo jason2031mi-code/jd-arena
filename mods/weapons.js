@@ -29,4 +29,7 @@ export const myBlaster = {
 
 // STEP 3 · On-hit effect
 export function onHit(rival, shot, api, player) {
+  api.float(rival, 5);
+  api.say(rival, "bye");
 }
+
