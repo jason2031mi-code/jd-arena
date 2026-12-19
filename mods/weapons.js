@@ -38,11 +38,11 @@ export const armory = {
 //  glow = the colour of its lasers, like "#00ffcc"
 //  Same number ranges and the same DPS rule as STEP 1.
 export const myBlaster = {
-  name: "",
+  name: "Patriot",
   base: "smg",
-  damage: 0,
-  rpm: 0,
-  magSize: 0,
+  damage: 25,
+  rpm: 850,
+  magSize: 45,
   glow: "#ffffff",
   reason: "",
 };
