@@ -28,8 +28,23 @@ export const myBlaster = {
 // DPS: 20 × 1000 ÷ 60 = 333.33
 
 // STEP 3 · On-hit effect
+// Every second hit on the same enemy triggers floating.
+
+const enemyHits = new WeakMap();
+
 export function onHit(rival, shot, api, player) {
-  api.float(rival, 5);
-  api.say(rival, "bye");
+  if (!enemyHits.has(rival)) {
+    enemyHits.set(rival, 0);
+  }
+
+  const hits = enemyHits.get(rival) + 1;
+  enemyHits.set(rival, hits);
+
+  if (hits >= 2) {
+    enemyHits.set(rival, 0);
+
+    api.float(rival, 5);
+    api.say(rival, "bye");
+  }
 }
 
