@@ -27,13 +27,13 @@
 // =============================================================
 
 export const online = {
-  nickname: "",
+  nickname: "Tryhard",
   color: "#2ee6ff",
-  codeLength: 0,
-  sendRate: 0,
-  tagsToWin: 0,
+  codeLength: 7,
+  sendRate: 12,
+  tagsToWin: 15,
   maxPlayers: 4,
-  reason: "",
+  reason: "I want matches to be competitive and exciting",
 };
 
 // MATCH RULE · CODE · Runs on your screen each time you tag out
