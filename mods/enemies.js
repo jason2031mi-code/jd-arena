@@ -28,6 +28,24 @@ export const waves = [
 export const reason =
   "Waves gradually increase enemy numbers to create a challenging battle.";
 
-// THINK · CODE · Rival decision-making.
+
 export function think(rival, player, api) {
+  if (!rival.sees) {
+    return;
+  }
+
+  if (player.aimingAt === rival) {
+    api.dodge(rival);
+    rival.memory.dodgeNext = true;
+    return;
+  }
+
+  if (rival.memory.dodgeNext) {
+    api.shoot(rival);
+    rival.memory.dodgeNext = false;
+  } else {
+    api.moveToward(rival, player);
+    rival.memory.dodgeNext = true;
+  }
 }
+
