@@ -31,7 +31,7 @@ export const online = {
   color: "#2ee6ff",
   codeLength: 7,
   sendRate: 12,
-  tagsToWin: 15,
+  tagsToWin: 9,
   maxPlayers: 4,
   reason: "I want matches to be competitive and exciting",
 };
