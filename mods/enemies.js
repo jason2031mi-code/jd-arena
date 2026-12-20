@@ -23,13 +23,13 @@ export const rivals = [
   {
     id: "rookie",
     look: "vanguard",
-    health: 0,
-    speed: 0,
-    damage: 0,
-    size: 1,
+    health: 200,
+    speed: 0.5,
+    damage: 5,
+    size: 3,
     tint: "#ff5533",
-    sightRange: 40,
-    attackRange: 25,
+    sightRange: 30,
+    attackRange: 15,
   },
 ];
 
