@@ -5,8 +5,8 @@
 
 export const rivals = [
   {
-    id: "rookie",
-    look: "vanguard",
+    id: "dookie",
+    look: "irregular",
     health: 200,
     speed: 0.8,
     damage: 5,
@@ -19,9 +19,9 @@ export const rivals = [
 
 // WAVES · groups of rivals that come one after another.
 export const waves = [
-  { rival: "rookie", count: 2, delay: 0 },
-  { rival: "rookie", count: 4, delay: 5 },
-  { rival: "rookie", count: 6, delay: 8 },
+  { rival: "rookie", count: 4, delay: 0 },
+  { rival: "rookie", count: 6, delay: 5 },
+  { rival: "rookie", count: 8, delay: 8 },
 ];
 
 // Reason · at least 5 words.
