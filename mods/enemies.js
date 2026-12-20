@@ -5,7 +5,7 @@
 
 export const rivals = [
   {
-    id: "dookie",
+    id: "rookie",
     look: "irregular",
     health: 200,
     speed: 0.8,
