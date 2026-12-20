@@ -30,21 +30,20 @@ export const myBlaster = {
 // STEP 3 · On-hit effect
 // Every second hit on the same enemy triggers floating.
 
-const enemyHits = new WeakMap();
 
-export function onHit(rival, shot, api, player) {
-  if (!enemyHits.has(rival)) {
-    enemyHits.set(rival, 0);
+export function onHit(rival, shot, api) {
+  if (rival.memory.patriotBonusUsed) {
+    return;
   }
 
-  const hits = enemyHits.get(rival) + 1;
-  enemyHits.set(rival, hits);
+  rival.memory.patriotHits =
+    (rival.memory.patriotHits || 0) + 1;
 
-  if (hits >= 2) {
-    enemyHits.set(rival, 0);
+  if (rival.memory.patriotHits >= 2) {
+    api.damage(rival, 30);
+    api.say("BYE!", rival);
 
-    api.float(rival, 5);
-    api.say(rival, "bye");
+    rival.memory.patriotBonusUsed = true;
   }
 }
 
